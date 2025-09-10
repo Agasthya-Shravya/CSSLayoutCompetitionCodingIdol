@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <title>CLC Team-5</title>
+    <meta name="description" content="This tastefully simple food blog template is the perfect blogger style for chefs, food critics, food bloggers, cookbooks and lifestyle bloggers. With a clean, minimal look and easy-to-use blogging platform, it puts your images and content front and center.">
+    <link rel="stylesheet" href="https://static.parastorage.com/services/third-party/fonts/Helvetica/fontFace.css">
+    <link rel="stylesheet" href="https://static.parastorage.com/unpkg/@wix/wix-fonts@1.14.0/madefor.min.css">
+    <link rel="stylesheet" href="https://static.parastorage.com/unpkg/@wix/wix-fonts@1.14.0/madeforDisplay.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="root">
+        <div data-hook="app">
+            <div data-hook="template-demo" class="CJ4D6R">
+                <div data-hook="desktop-view" class="Woz8P7">
+                    <iframe id="content-iframe" data-hook="desktop-iframe" src="https://www.wix.com/demone2/food-blog" title="Food Blog" width="100%" height="100%" class="eZTjsa"></iframe>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <script src="https://static.parastorage.com/polyfill/v3/polyfill.min.js?features=default,es6,es7,es2017,es2018,es2019,fetch&amp;flags=gated&amp;unknown=polyfill"></script>
+    <script src="//static.parastorage.com/unpkg/react@18.2.0/umd/react.production.min.js" crossorigin=""></script>
+    <script src="//static.parastorage.com/unpkg/react-dom@18.2.0/umd/react-dom.production.min.js" crossorigin=""></script>
+    <script src="//static.parastorage.com/services/cookie-consent-policy-client/1.866.0/app.bundle.min.js"></script>
+    <script src="//static.parastorage.com/services/dealer-lightbox/2.0.260/dealer-lightbox.bundle.min.js"></script>
+    <script src="//static.parastorage.com/services/marketing-template-viewer/1.2144.0/app.bundle.min.js"></script>
+    <script>
+        document.getElementById('content-iframe').onload = function() {
+            var iframe = document.getElementById('content-iframe');
+            var iframeDoc = iframe.contentDocument || iframe.contentWindow.document;
+
+            var links = iframeDoc.querySelectorAll('a[href*="facebook.com"], a[href*="twitter.com"]');
+            links.forEach(function(link) {
+                link.remove();
+            });
+        };
+    </script>
+</body>
+</html>
